@@ -101,6 +101,20 @@ Ideas being considered (not built yet):
 - Review every application. You're responsible for what's submitted in your name.
 - Keep your filled-in templates (profile, master resume, Q&A bank) and your tracker **private**. Don't commit them to a public repo. The `.gitignore` here blocks the usual file names.
 
+## Contributing
+
+Found a problem, or improved something? Please share it back:
+- **Bugs and ideas:** open an issue on GitHub.
+- **Improvements:** fork the repo and open a pull request.
+- Never include personal information (yours or anyone else's) in an issue or pull request.
+
 ## License
 
-MIT. See `LICENSE`.
+**CC BY-NC-SA 4.0** (Creative Commons Attribution-NonCommercial-ShareAlike). See `LICENSE`.
+
+- ✅ Free to use and change for your own job search.
+- ✅ Free to share, with credit and a link back to this repo.
+- ❌ No commercial use: don't sell it, sell access to it, or use it in a paid product or service.
+- 🔁 If you share a changed version, it must use this same license.
+
+For commercial use, contact the copyright holder through GitHub.
