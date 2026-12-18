@@ -80,6 +80,7 @@ flowchart LR
   - Schedule runs right after your limit usually resets.
   - Higher plans allow more per session.
 - **Some steps always need you.** Sign-ins, two-factor codes, CAPTCHAs, account creation, assessments, and video interviews stop the run. Many large employers' portals (and most government ones) require an account, so those jobs usually land on your "Apply yourself" list.
+- **Some sites distrust automated browsers.** "Are you human" checks (like Cloudflare) fail more often in the Claude desktop app's built-in browser than in your own Chrome with the Claude in Chrome extension. See "Choosing a browser" in `docs/setup.md`.
 - **Your computer has to be on.** The browser runs on your machine. If it sleeps or goes offline mid-run, the run stops partway, and a half-filled form may need to be finished by hand.
 - **Job boards are search-only.** Jobs that can only be applied to through a board's built-in apply (e.g. Easy Apply) aren't submitted by the agent.
 - **It makes mistakes.** Fit scores, resume choices, and form answers can be wrong. That's why every submit waits for your review.

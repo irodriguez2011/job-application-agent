@@ -5,11 +5,27 @@ About an hour the first time. Most of it is filling in your own information.
 ## What you need
 
 - A Claude plan with Projects and scheduled tasks (see "Limitations" in the README).
-- A browser Claude can use to open job sites and fill forms (for example Claude in Chrome, or the browser built into the Claude desktop app).
+- A browser Claude can control to open job sites and fill forms. See "Choosing a browser" below.
 - A tracker. Any of the options in step 2 works; Claude needs a connector for it, unless you use a local CSV file.
 - Optional: an email connector (Gmail, Outlook) so the agent can spot application confirmations and status updates.
 - A folder on your computer for resume files.
 - Python 3 with `python-docx`, plus LibreOffice, if you want to run `scripts/check_resume.py`.
+
+## Choosing a browser
+
+The agent needs one browser it can control. There are two options:
+
+| | **Claude in Chrome** (browser extension) — recommended | **Built-in browser** (inside the Claude desktop app) |
+|---|---|---|
+| What it is | Claude works in tabs inside your own Google Chrome | A separate browser panel inside the Claude desktop app |
+| Sign-ins | Uses the sign-ins you already have in Chrome | You sign in to each site again inside it |
+| How sites treat it | **Trusted more.** It's your everyday browser, so job sites and "are you human" checks (like Cloudflare) are more likely to let it through. | Some sites treat it like a bot and may block it or fail their human checks |
+| What you need | Google Chrome plus the Claude in Chrome extension | Only the Claude desktop app |
+
+- **Recommended:** Claude in Chrome. In real use, an application that kept failing its human check in the built-in browser went through in Chrome.
+- **No Chrome?** Use the built-in browser. It works without installing anything else, but expect some sites to push back.
+- Browser support can change over time; check Anthropic's current docs before setting up.
+- Either way, **you** still handle CAPTCHAs and "verify you're human" boxes. The agent stops and hands those to you.
 
 ## Steps
 
