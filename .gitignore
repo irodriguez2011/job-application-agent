@@ -1,0 +1,16 @@
+# Your personal files: keep these private
+profile.md
+master-resume.md
+qa-bank.md
+*.docx
+*.pdf
+tracker*.xlsx
+tracker-export*.csv
+resumes/
+library/
+tailored/
+
+# System files
+.DS_Store
+__pycache__/
+*.pyc
