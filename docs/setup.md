@@ -6,7 +6,8 @@ About an hour the first time. Most of it is filling in your own information.
 
 - A Claude plan with Projects and scheduled tasks (see "Limitations" in the README).
 - A browser Claude can use to open job sites and fill forms (for example Claude in Chrome, or the browser built into the Claude desktop app).
-- A Google account for the tracker (Google Sheets connector). Gmail connector is optional.
+- A tracker. Any of the options in step 2 works; Claude needs a connector for it, unless you use a local CSV file.
+- Optional: an email connector (Gmail, Outlook) so the agent can spot application confirmations and status updates.
 - A folder on your computer for resume files.
 - Python 3 with `python-docx`, plus LibreOffice, if you want to run `scripts/check_resume.py`.
 
@@ -26,16 +27,25 @@ Don't commit these filled-in files to a public repo. The `.gitignore` here alrea
 
 ### 2. Create the tracker
 
-1. Create a new Google Sheet.
-2. Make three tabs: `Applications`, `Daily Count`, `Events`.
-3. Import the matching CSV from `templates/` into each tab (File → Import → Replace current sheet).
-4. Copy the sheet's ID (the long string in its URL) into `profile.md`.
+Use whichever tool you already like. The agent only needs to read rows and add or update them.
+
+| Tracker | Connect it | Set it up |
+|---|---|---|
+| **Google Sheets** | Google Sheets connector | New sheet with three tabs: `Applications`, `Daily Count`, `Events`. Import each CSV from `templates/` into its tab (File → Import → Replace current sheet). |
+| **Notion** | Notion connector | Three databases (or one database for Applications plus two simple tables). Import each CSV (Notion: ••• → Import → CSV). Turn columns like Status, Job Type, and Fit Score into Select properties if you like. |
+| **Excel** (OneDrive / SharePoint) | Microsoft 365 connector | New workbook with three sheets; paste or import each CSV. Keep it in OneDrive so the connector can reach it. |
+| **Airtable** | Airtable connector | New base; import each CSV as its own table. |
+| **Local CSV files** | None needed (works when Claude can reach a folder on your computer) | Copy the three CSVs into your resume folder and point `profile.md` at them. Simplest setup, but no live view on your phone. |
+
+Then put the tracker tool and its link, ID, or file path in `profile.md`.
+
+Connector names and availability can change; check which ones your Claude plan offers.
 
 ### 3. Create the Claude Project
 
 1. New Project. Paste `CLAUDE.md` into the project instructions.
 2. Upload `profile.md`, `master-resume.md`, `qa-bank.md`, `docs/playbook.md`, and `docs/guardrails.md` as project files.
-3. Connect Google Sheets (and Gmail if you want).
+3. Connect your tracker (and your email if you want).
 
 ### 4. Build your first resume
 

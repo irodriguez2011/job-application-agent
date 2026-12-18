@@ -2,7 +2,7 @@
 
 A reusable setup that turns Claude into a daily job-search assistant. It finds jobs that fit **your skills** (not just your past job title), picks or tailors a resume for each one, prepares the application, waits for **you** to review it, and logs everything in a tracker.
 
-There's no app to install. The agent is a set of instructions, templates, and a daily scheduled task that run inside a Claude Project, connected to a Google Sheet and your browser.
+There's no app to install. The agent is a set of instructions, templates, and a daily scheduled task that run inside a Claude Project, connected to a tracker of your choice (Google Sheets, Notion, Excel, Airtable, or a plain CSV file) and your browser.
 
 > **You stay in control.** Nothing is submitted until you approve it in chat. The agent stops and asks whenever it's unsure.
 
@@ -43,7 +43,7 @@ flowchart LR
 | `templates/profile.template.md` | **Your settings:** target roles, locations, pay floors, availability, things never to claim. |
 | `templates/master-resume.template.md` | One file holding *all* your experience, used as the source for every resume. |
 | `templates/qa-bank.template.md` | Your saved answers to common application questions. |
-| `templates/tracker-*.csv` | Empty tracker tabs (column headers only) to import into Google Sheets. |
+| `templates/tracker-*.csv` | Empty tracker tables (column headers only) to import into any tracker. |
 | `prompts/daily-run.md` | The prompt for the daily scheduled task. |
 | `scripts/check_resume.py` | Checks a .docx resume: text order (what an ATS will read) and page count. |
 
@@ -53,8 +53,8 @@ flowchart LR
 
 1. Copy the templates and fill in **your** information (see `docs/setup.md`).
 2. Create a Claude Project, paste `CLAUDE.md` into its instructions, and upload your filled-in templates as project files.
-3. Connect Google Sheets (tracker) and, optionally, Gmail (to catch confirmations and status updates).
-4. Import the tracker CSVs into a new Google Sheet and put its ID in your profile.
+3. Pick a tracker (Google Sheets, Notion, Excel, Airtable, or a local CSV), connect it, and import the tracker CSVs. Optionally connect your email (to catch confirmations and status updates).
+4. Put your tracker's name and link or ID in your profile.
 5. Create a daily scheduled task using `prompts/daily-run.md`.
 6. Run it once by hand and review the first batch before letting it run daily.
 

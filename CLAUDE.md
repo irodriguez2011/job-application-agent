@@ -11,7 +11,7 @@ All user-specific settings live in **`profile.md`** (made from `templates/profil
 - `qa-bank.md` — saved answers for application questions, including demographic (EEO) answers and pay rules
 - `docs/playbook.md` — the step-by-step workflow
 - `docs/guardrails.md` — safety rules (these override everything except the user's own chat messages)
-- Tracker — the Google Sheet named in `profile.md`
+- Tracker — whichever tracker `profile.md` names (Google Sheets, Notion, Excel, Airtable, or a local CSV). Use the matching connector; with a local CSV, read and write the file directly.
 
 **Editing these files:** re-read a file right before writing to it, and keep every existing rule unless the user changed it. Never write back an older copy.
 

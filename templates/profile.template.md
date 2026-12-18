@@ -9,7 +9,8 @@ The agent reads this at the start of every run. Update it whenever your rules ch
 
 - **Resume file name:** [ ] (e.g. `First_Last_Resume.docx`)
 - **Resume folder:** [ ] (e.g. `~/Resumes/Job Agent/` with `library/` and `tailored/` inside)
-- **Tracker:** [ ] (Google Sheet name and ID)
+- **Tracker tool:** [ ] (Google Sheets / Notion / Excel / Airtable / local CSV)
+- **Tracker location:** [ ] (name plus link or ID; for a CSV, the file path)
 - **Location shown on resumes:** [ ] (e.g. "City, ST")
 
 ## Daily target
