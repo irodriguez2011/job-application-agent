@@ -6,6 +6,8 @@ There's no app to install. The agent is a set of instructions, templates, and a 
 
 > **You stay in control.** Nothing is submitted until you approve it in chat. The agent stops and asks whenever it's unsure.
 
+> 🚧 **Work in progress.** This is an early version that has only been run by its author so far. Expect rough edges in the setup steps and rules. Suggestions and bug reports are welcome through GitHub Issues.
+
 ---
 
 ## How it works
@@ -81,6 +83,15 @@ flowchart LR
 - **Your computer has to be on.** The browser runs on your machine. If it sleeps or goes offline mid-run, the run stops partway, and a half-filled form may need to be finished by hand.
 - **Job boards are search-only.** Jobs that can only be applied to through a board's built-in apply (e.g. Easy Apply) aren't submitted by the agent.
 - **It makes mistakes.** Fit scores, resume choices, and form answers can be wrong. That's why every submit waits for your review.
+
+---
+
+## What's next
+
+Ideas being considered (not built yet):
+- Search company job boards through their public job feeds (APIs) instead of opening pages one by one. Faster, and lighter on usage limits.
+- Setup guides tested with each tracker option (Notion, Excel, Airtable).
+- Example filled-in templates using a made-up person, so setup is easier to follow.
 
 ---
 
